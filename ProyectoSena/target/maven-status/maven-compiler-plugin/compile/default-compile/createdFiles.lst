@@ -1,0 +1,5 @@
+dao\ClienteDAO.class
+conexion\Conexion.class
+TestCliente.class
+modelo\Cliente.class
+Controlador.class
